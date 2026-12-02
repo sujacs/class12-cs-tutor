@@ -1,2 +1,4 @@
-
-tutor_brain.py
+flask
+google-genai
+twilio
+gunicorn
